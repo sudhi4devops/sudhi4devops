@@ -9,6 +9,8 @@ from Terraform landing zones and Azure DevOps pipelines to Ansible patching of R
 - 🐧 Linux: RHEL 8/9 at scale, Satellite content lifecycle, CIS hardening, systemd automation
 - 📈 Observability: Prometheus, Grafana, Alertmanager, Loki, Azure Monitor
 - 🔐 DevSecOps: policy as code (OPA), image scanning, SBOMs, signed images, secret scanning
+- 🏦 Banking security: PCI DSS v4.0.1 controls, HSM key management, tokenization, mTLS, Vault, QCB data residency
+- ⚡ GPU computing: CUDA C++ kernels on AKS GPU nodes
 - 🛡️ Background in **oil & gas Permit-to-Work and HSE** (NEBOSH IGC): I bring a safety-first, change-controlled mindset to production systems
 
 ## Tech stack
@@ -47,6 +49,20 @@ How they fit together: a **landing zone** and **AKS platform** built with Terraf
 | 📈 Observability | [observability-stack](https://github.com/sudhi4devops/observability-stack) | Prometheus/Grafana/Loki, unit-tested alert rules, runbooks |
 | 🔁 Migration | [onprem-to-azure-migration-toolkit](https://github.com/sudhi4devops/onprem-to-azure-migration-toolkit) | Discovery, right-sizing, 6R strategy, dependency-based waves, cutover runbooks |
 | 🔐 DevSecOps | [devsecops-policy-as-code](https://github.com/sudhi4devops/devsecops-policy-as-code) | OPA/Conftest guardrails, reusable policy gate, gitleaks, Trivy |
+
+## Banking & regulated-industry projects
+
+Built around what banks in Qatar and the GCC assess: **PCI DSS v4.0.1**, **QCB cloud and data-residency
+regulations**, encryption and key custody, audit evidence and proven recovery.
+
+| Area | Project | Highlights |
+|---|---|---|
+| 🏦 Secure cloud | [banking-secure-landing-zone](https://github.com/sudhi4devops/banking-secure-landing-zone) | Private endpoints only, HSM-backed customer-managed keys, Firewall Premium IDPS, WORM audit logs, Qatar data-residency policy |
+| 🔐 Encryption | [payments-api-encryption](https://github.com/sudhi4devops/payments-api-encryption) | Card tokenization, envelope encryption with key rotation, mutual TLS, tamper-evident audit trail |
+| 🔑 Secrets & PKI | [vault-pki-secrets-management](https://github.com/sudhi4devops/vault-pki-secrets-management) | Vault transit encryption, 24h mTLS certificates, 1h dynamic DB credentials, separation of duties |
+| 📋 Compliance | [banking-devsecops-compliance](https://github.com/sudhi4devops/banking-devsecops-compliance) | Four-eyes gates, signed commits, SLSA provenance, automated PCI DSS evidence, post-quantum crypto inventory |
+| ⚡ GPU / CUDA | [cuda-fraud-detection-gpu](https://github.com/sudhi4devops/cuda-fraud-detection-gpu) | CUDA C++ fraud-scoring kernel with CPU fallback, AKS GPU node pool |
+| 🛟 Resilience | [banking-resilience-dr](https://github.com/sudhi4devops/banking-resilience-dr) | Failover drill measuring RTO 3.3s / RPO 0, canary rollbacks on SLO breach, chaos game days |
 
 ## Connect
 
