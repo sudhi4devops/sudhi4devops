@@ -29,6 +29,15 @@ from Terraform landing zones and Azure DevOps pipelines to Ansible patching of R
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
+## Live proof
+
+> Every push and every week, a real Kubernetes cluster is created in CI, Argo CD deploys my GitOps repo,
+> the app is smoke-tested and self-healing is proven.
+> **All apps Synced + Healthy · deleted Deployment restored from Git in ~8 s** → [latest run](https://github.com/sudhi4devops/k8s-argocd-gitops/actions/runs/48009929656)
+>
+> A failover drill kills a PostgreSQL primary under load every week: **RTO 3.3 s, 0 committed transactions
+> lost** → [banking-resilience-dr](https://github.com/sudhi4devops/banking-resilience-dr/actions/workflows/ci.yml)
+
 ## Featured projects
 
 How they fit together: a **landing zone** and **AKS platform** built with Terraform, apps shipped through
