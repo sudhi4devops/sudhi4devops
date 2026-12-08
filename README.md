@@ -29,6 +29,16 @@ from Terraform landing zones and Azure DevOps pipelines to Ansible patching of R
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
+## About this portfolio
+
+My production work lives in private company repositories I can't publish, including the **Kalambi private
+banking platform** at Redefine Technologies (Azure infrastructure, Azure DevOps pipelines, Terraform/Bicep)
+and the **H2O trading application** at Ionob Technologies (CI/CD, multi-environment Terraform, monitoring).
+
+In December 2026 I rebuilt the key patterns from that work here in the open, so they can be reviewed: each
+repository is tested in CI, several deploy for real on every run, and they're maintained continuously with
+automated dependency updates.
+
 ## Live proof
 
 > Every push and every week, a real Kubernetes cluster is created in CI, Argo CD deploys my GitOps repo,
